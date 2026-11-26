@@ -1,4 +1,4 @@
-```gitignore
+
 # 가상환경
 .venv/
 venv/
@@ -21,3 +21,6 @@ __pycache__/
 # 운영체제·편집기 임시 파일
 .DS_Store
 Thumbs.db
+
+# 로컬 설정과 비밀정보
+config/
