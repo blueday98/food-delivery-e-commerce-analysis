@@ -358,7 +358,7 @@ Dirty 버전에는 실제 운영 데이터에서 발생할 수 있는 결측값,
 ## 프로젝트 구조
 
 ```text
-coupang_eats_pf/
+food-delivery-e-commerce_pf/
 ├── analysis/
 │   ├── 01_data_understanding.ipynb
 │   ├── 02_order_process_analysis.ipynb
