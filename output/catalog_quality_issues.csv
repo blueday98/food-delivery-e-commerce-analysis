@@ -1,0 +1,223 @@
+﻿priority,issue,table_name,target_id,reference_id,action
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1801,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1802,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1803,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1804,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1806,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1807,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1808,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1809,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1810,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1811,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1814,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1816,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1817,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1818,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1819,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1820,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1822,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1823,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1824,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1825,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1827,,옵션 연결 또는 최소 선택 수 확인
+P1,필수 선택 수가 실제 옵션 수보다 큼,modifier_groups,1828,,옵션 연결 또는 최소 선택 수 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,756,11798.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,1175,11038.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,1775,11632.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,2204,11576.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,2236,11257.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,2305,11031.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,2395,11617.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,2438,11471.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,3087,11381.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,3463,11634.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,3580,11273.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,3815,11502.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,4283,11422.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,4499,10997.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,4676,11203.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,4846,11706.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,5664,11049.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,5722,11565.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6281,11004.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6286,11006.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6589,11796.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6603,11421.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6756,10854.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,6844,11389.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,7018,10970.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,7171,11516.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,7767,11659.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,8069,11655.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,8200,11778.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,8620,11289.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,8833,11520.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9319,11725.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9494,11090.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9538,11587.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9543,11287.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9609,10801.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9666,10944.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9750,11319.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9843,11429.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,9917,11708.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,10389,11229.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,10734,10914.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,10889,10934.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,10913,11469.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,11416,11108.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,11930,11154.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,11949,10941.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12028,11770.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12221,10830.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12388,10804.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12714,11208.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12796,11479.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,12948,11666.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,13282,11795.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,13336,11211.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,13534,11648.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,13799,10819.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,13838,11770.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,14722,11372.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,14763,11324.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,14773,11066.0,옵션 ID 확인
+P2,존재하지 않는 세부 옵션 참조,order_item_modifiers,14855,11354.0,옵션 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,18,200350.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,125,200829.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,195,200485.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,197,200018.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,411,200616.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,831,200113.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,2493,200265.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,2714,200936.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,2857,200354.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3095,200765.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3219,200240.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3384,200879.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3714,200308.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3954,200516.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,3993,200682.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,4095,200536.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,5134,200669.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,5232,200890.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,5448,200111.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,5927,200403.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,5962,200164.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,6120,200730.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,6206,200732.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,6313,200126.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,6831,200633.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,7073,200256.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,7607,200862.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,7796,200068.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8025,200121.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8157,200012.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8210,200642.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8537,200457.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8668,200661.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,8697,200254.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,9430,200239.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,9473,200336.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,9547,200471.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,10312,200806.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,10498,200190.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,10796,200125.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,10798,200350.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,10853,200466.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11351,200718.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11440,200535.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11448,200254.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11460,200724.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11521,200184.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11713,200808.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11716,200440.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,11986,200390.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12129,200292.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12403,200818.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12408,200844.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12483,200080.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12496,200571.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12621,200056.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12736,200416.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,12945,200129.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,13181,200411.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,13205,200473.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,13253,200818.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,13867,200022.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,13921,200451.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14024,200219.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14078,200512.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14149,200384.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14182,200654.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14404,200224.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14557,200380.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14741,200701.0,주문상품 ID 확인
+P2,존재하지 않는 주문상품 참조,order_item_modifiers,14875,200821.0,주문상품 ID 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,26,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,42,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,52,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,61,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,77,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,78,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,89,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,131,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,181,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,187,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,193,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,207,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,217,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,234,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,245,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,263,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,293,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,294,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,307,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,360,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,365,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,384,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,407,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,415,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,592,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,596,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,600,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,606,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,626,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,639,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,726,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,786,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,787,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,808,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,829,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,921,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,923,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,924,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,984,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1008,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1026,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1073,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1114,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1143,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1188,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1268,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1296,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1299,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1310,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1337,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1356,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1380,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1403,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1410,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1435,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1438,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1453,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1455,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1478,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1573,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1604,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1621,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1638,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1745,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1746,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1750,,메뉴 가격 확인
+P2,메뉴 가격 결측 또는 범위 오류,menu_items,1766,,메뉴 가격 확인
